@@ -2,12 +2,12 @@ import { Suspense } from 'react';
 import Link from 'next/link'
 
 import classes from './page.module.css';
+import { getMeals } from '../../util/meals'
 import MealsGrid from '@/components/meals/meals-grid';
 
 async function Meals() {
   console.log('Fetching meals');
-  const data = await fetch('http://localhost:5000/meals')
-  const meals = await data.json()
+  const meals = await getMeals()
 
   return <MealsGrid meals={meals} />;
 }
@@ -24,7 +24,7 @@ export default function MealsPage() {
                     Choose your favorite recipe and cook it yourself. It is easy and fun!
                 </p>
                 <p className={classes.cta}>
-                    <Link href="/meals/share">Share Your Favorite Recipe</Link>
+                    {/* <Link href="/meals/share">Share Your Favorite Recipe</Link> */}
                 </p>
             </header>
             <main className={classes.main}>

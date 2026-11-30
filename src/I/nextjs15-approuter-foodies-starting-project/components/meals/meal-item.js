@@ -9,13 +9,14 @@ export default function MealItem({ title, slug, image, summary, creator }) {
   return (
     <article className={classes.meal}>
       <header>
-         {/* <div className={classes.image}>
+         <div className={classes.image}>
           <Image
-            src={`/assets/${image}`}
+            src={`http://localhost:3000/images/${image}`}
             alt={title}
             fill
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
-        </div> */}
+        </div>
         <div className={classes.headerText}>
           <h2>{title}</h2>
           <p>by {creator}</p>
