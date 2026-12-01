@@ -272,8 +272,9 @@
 ### Nov 30 (Day 23) Week 13
 
 - Announcement: Assignment 5 - Testing an Application with Jest and React Testing Library released today November 30 and will be due in 2.5 weeks December 16
-  - *Work Period*
   - [Review App Router](https://nextjs.org/docs/app/getting-started/layouts-and-pages)
+  - [App Router Example](https://github.com/dmit-2008/DMIT2008-OE01-Fall-2026/tree/main/src/I/nextjs15-approuter-foodies-starting-project)
+  -  *Work Period*
 
 
 
@@ -281,6 +282,8 @@
 
 
 - Announcement: Final Project (Theory 2) DUE ON DEC 4
+  - [React Query (Tanstack Query) Overview](https://tanstack.com/query/latest/docs/framework/react/overview)
+  - [React Query (Tanstack Query) Example](https://github.com/dmit-2008/DMIT2008-OE01-Fall-2026/tree/main/src/J/starting-project-with-react-query)
   - *Work Period*
 
 
