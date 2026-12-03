@@ -284,6 +284,12 @@
 - Announcement: Final Project (Theory 2) DUE ON DEC 4
   - [React Query (Tanstack Query) Overview](https://tanstack.com/query/latest/docs/framework/react/overview)
   - [React Query (Tanstack Query) Example](https://github.com/dmit-2008/DMIT2008-OE01-Fall-2026/tree/main/src/J/starting-project-with-react-query)
+  - Get the Starter Kit for the React Query in-class demo; this is an ad-hoc starter kit that you can quickly grab using pnpm.
+  
+  ```ps
+  pnpm dlx tiged --disable-cache --force https://github.com/dmit-2008/DMIT2008-OE01-Fall-2026/tree/main/src/J/starting-project-with-react-query ./src/J/starting-project-with-react-query
+  ```
+
   - *Work Period*
 
 
