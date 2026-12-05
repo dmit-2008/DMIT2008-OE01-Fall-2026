@@ -290,6 +290,7 @@
 
 ### Dec 7 (Day 25) Week 14
 
+  - Lecture - [Prop Drilling](https://react.dev/learn/passing-data-deeply-with-context)
   - Begin [Part K](./src/K/ReadMe.md)
     - `useContext()` and Application State
     - This has a [**backend**](./src/K/rest-reviews-with-context-toast-START/reviews-mock-backend) and a [**front-end**](./src/K/rest-reviews-with-context-toast-START/reviews-rest-app)
@@ -302,7 +303,7 @@
 
   - Continue [Part K](./src/K/ReadMe.md)
     - Authentication
-      - Video (6:22): [Why OAuth is Breaking Your App - Fix These 10 Mistakes](https://youtu.be/WrA1XVtaU0g?si=lsGyTqYhl9vmoSfb)
+      - [Best Current Practice for OAuth 2.0 Security](https://datatracker.ietf.org/doc/html/rfc9700)
     - This also has a [*backend*](./src/K/authentication-example-START/authentication-mock-backend/) and a [*front-end*](./src/K/authentication-example-START/app-state-auth-example-new/)
     - Again, we will follow the [*instructions*](./src/K/authentication-example-START/README.md) and see where we end up.
 
@@ -311,8 +312,8 @@
 
 ### Dec 14 (Day 27) Week 15
 
-- Announcement: Assignment 5 DUE ON DEC 16
-  - Complete [Part K](https://github.com/DG-InClass/DMIT-2008-A01-Sep-2025/blob/main/src/K/authentication-example-START/README.md#9-lets-protect-our-dashboard-page-this-should-only-available-to-users-that-are-authenticated-so-we-want-to-reroute-our-unauthenticated-users-lets-do-this-with-our-useauth-hook) <!-- ewww -- >
+- Announcement: Assignment 5 DUE ON DEC 16 (NO EXTENSION, WE MUST SUBMIT YOUR GRADES ON TIME)
+  - Complete [Part K](https://github.com/DG-InClass/DMIT-2008-A01-Sep-2025/blob/main/src/K/authentication-example-START/README.md#9-lets-protect-our-dashboard-page-this-should-only-available-to-users-that-are-authenticated-so-we-want-to-reroute-our-unauthenticated-users-lets-do-this-with-our-useauth-hook) 
   - General Review
 
 
