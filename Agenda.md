@@ -295,6 +295,7 @@
     - `useContext()` and Application State
     - This has a [**backend**](./src/K/rest-reviews-with-context-toast-START/reviews-mock-backend) and a [**front-end**](./src/K/rest-reviews-with-context-toast-START/reviews-rest-app)
     - We will follow the [**instructions**](./src/K/rest-reviews-with-context-toast-START/README.md) and see where they lead....
+    - Read useContext [Takeaways](./src/K/Takeaways.md)
 
 
 
