@@ -290,7 +290,7 @@
 
 ### Dec 7 (Day 25) Week 14
 
-  - Lecture - [Prop Drilling](https://react.dev/learn/passing-data-deeply-with-context)
+  - Lecture - [Passing Data Deeply with Context to avoid Prop Drilling](https://react.dev/learn/passing-data-deeply-with-context)
   - Begin [Part K](./src/K/ReadMe.md)
     - `useContext()` and Application State
     - This has a [**backend**](./src/K/rest-reviews-with-context-toast-START/reviews-mock-backend) and a [**front-end**](./src/K/rest-reviews-with-context-toast-START/reviews-rest-app)
