@@ -8,18 +8,33 @@ import TextField from '@mui/material/TextField';
 import FormControlLabel from '@mui/material/FormControlLabel';
 import Checkbox from '@mui/material/Checkbox';
 
-
+import { useAuth } from './state/AuthProvider'
+import { useNotification } from './state/AppNotification'
 
 export default function LoginForm(){
   const [email, setEmail] = useState("")
   const [password, setPassword] = useState("")
   const router = useRouter()
 
-  /* import the hook here */
+  // call the functions from hook
+  const { signIn } = useAuth()
+  const { showNotification } = useNotification()
   
   const handleLogin = (event)=> {
     event.preventDefault()
-    /* make the sign in request here. */
+    // call the API request for sign-in
+    signIn({email, password}).then(()=>{
+      showNotification({
+        message: "Login successful",
+        severity: "success"
+      })
+      router.push('/dashboard/')
+    }).catch((error)=>{
+      showNotification({
+        message: "Login unsuccessful",
+        severity: "error"
+      })
+    })
   }
 
   return <Box component="form" noValidate sx={{ mt: 1 }}
