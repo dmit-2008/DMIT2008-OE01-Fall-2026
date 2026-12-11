@@ -1,14 +1,23 @@
-import { useState, useContext, createContext } from 'react'
+import { useRouter } from 'next/router'
+import { useState, useEffect, useContext, createContext } from 'react'
 
 import { login } from '@/utils/api/auth'
 
 export const AuthenticationContext = createContext({})
 
-export const useAuth = () =>{
+export const useAuth = (options = {protectedPage: false}) =>{
     const context = useContext(AuthenticationContext)
     if(!context){
         throw new Error(`useAuth must be used within AuthProvider`)
     }
+    // re-route the user if logged out
+    const router = useRouter()
+    useEffect(() => {
+        // check if the user is not authenticated and if it's a protected page
+        if(!context.isAuthenticated && options.protectedPage){
+            router.push("/")
+        }
+    }, [context.isAuthenticated])
     return context
 }
 
