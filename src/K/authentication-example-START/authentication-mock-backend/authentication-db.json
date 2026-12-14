@@ -7,6 +7,14 @@
       "lastname": "James",
       "age": 34,
       "id": 1
+    },
+    {
+      "email": "olivier@mail.com",
+      "password": "$2a$10$69Y8tZYjA1oRqB8QcpyXFuo13EJiYVxDNQ/OC4b3QSyzaSiIo77.2",
+      "firstname": "Olivier",
+      "lastname": "James",
+      "age": 30,
+      "id": 2
     }
   ],
   "posts": [
@@ -15,6 +23,11 @@
       "body": "this post is going to blow up.",
       "userId": 1,
       "id": 2
+    },
+    {
+      "title": "a post that is way too awesome",
+      "body": "this post is going to blow up.",
+      "id": 3
     }
   ],
   "comments": []
